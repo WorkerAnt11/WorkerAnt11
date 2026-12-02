@@ -1,0 +1,8 @@
+{
+  "name": "FloraSort — Manajemen Tanaman Reject",
+  "description": "Demo interaktif pengecekan kualitas, manajemen stok, dan penjualan tanaman reject dengan akses tersinkronisasi untuk Karyawan dan Owner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
